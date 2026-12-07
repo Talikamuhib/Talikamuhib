@@ -2,9 +2,11 @@
 
 **Business & AI Analyst | Healthcare Data Scientist**
 
-*Find the bottleneck. Put AI to work responsibly.*
+*Curious about AI. Focused on making work and care better.*
 
-I analyze business workflows to uncover bottlenecks and guide responsible AI adoption. My projects span healthcare analytics, machine learning, medical imaging, EEG research, and climate data.
+I love exploring how AI can make things better, from healthcare to business and beyond. With a background in computer science and healthcare data science, I look for the real problem first, then find practical, responsible ways AI can help.
+
+My projects bring together healthcare analytics, predictive modelling, medical imaging, EEG research, language-model evaluation, climate data, and visualisation.
 
 ## What I Do
 

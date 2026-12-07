@@ -1580,6 +1580,8 @@ body:hover .custom-cursor { opacity: 1; }
   --accent-2: #316c88;
   --accent-soft: rgba(23, 107, 91, 0.08);
   --accent-ring: rgba(49, 108, 136, 0.2);
+  --signal: #b04f3e;
+  --signal-soft: rgba(176, 79, 62, 0.12);
   --done: #147a50;
   --progress: #8a5a00;
   --research: #6750a4;
@@ -1603,6 +1605,8 @@ body:hover .custom-cursor { opacity: 1; }
   --accent-2: #91bdd5;
   --accent-soft: rgba(139, 209, 187, 0.12);
   --accent-ring: rgba(145, 189, 213, 0.24);
+  --signal: #f2a58f;
+  --signal-soft: rgba(242, 165, 143, 0.13);
   --done: #66d3a0;
   --progress: #f0c36a;
   --research: #c2a8f0;
@@ -1690,8 +1694,16 @@ h1, h2, h3 {
 }
 
 .hero-content {
-  width: min(760px, 100%);
+  width: 100%;
   text-align: left;
+}
+
+.hero-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(260px, 0.85fr);
+  align-items: center;
+  gap: clamp(32px, 6vw, 80px);
+  width: 100%;
 }
 
 .hero-kicker {
@@ -1729,6 +1741,51 @@ h1, h2, h3 {
   flex-wrap: wrap;
   gap: 10px;
   margin-top: 26px;
+}
+
+.hero-process {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--border-strong);
+}
+
+.hero-process li {
+  display: grid;
+  grid-template-columns: 38px minmax(0, 1fr);
+  gap: 12px;
+  align-items: start;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.hero-process-number {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border: 1px solid var(--signal);
+  border-radius: 50%;
+  color: var(--signal);
+  font-size: 0.75rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.hero-process li > span:last-child {
+  display: grid;
+  gap: 3px;
+}
+
+.hero-process strong {
+  color: var(--text);
+  font-size: 0.95rem;
+}
+
+.hero-process small {
+  color: var(--text-muted);
+  font-size: 0.86rem;
+  line-height: 1.5;
 }
 
 .btn {
@@ -1882,6 +1939,10 @@ h1, h2, h3 {
 }
 
 @media (max-width: 640px) {
+  .hero-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 34px;
+  }
   .hero {
     padding: 126px 0 64px;
   }
