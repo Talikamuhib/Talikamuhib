@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description"
-    content="Taliqa Muhib — HealthTech Data Scientist and Healthcare AI Researcher working at the intersection of machine learning, clinical data, and patient pathway analytics." />
+    content="Taliqa Muhib analyzes business workflows to uncover bottlenecks and guide responsible AI adoption, with work spanning healthcare, machine learning, and climate analytics." />
   <meta name="author" content="Taliqa Muhib" />
-  <meta name="theme-color" content="#0b1120" />
+  <meta name="theme-color" content="#ffffff" />
 
   <!-- Favicons -->
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
@@ -15,20 +15,34 @@
   <link rel="mask-icon" href="favicon.svg" color="#2dd4bf" />
 
   <!-- Open Graph -->
-  <meta property="og:title" content="Taliqa Muhib | HealthTech Data Scientist" />
+  <meta property="og:title" content="Taliqa Muhib | Business &amp; AI Analyst" />
   <meta property="og:description"
-    content="Healthcare AI Researcher | Patient Pathway Analytics | Predictive Modelling" />
+    content="Business bottleneck analysis and responsible AI adoption, grounded in healthcare analytics, machine learning, research, and climate data." />
   <meta property="og:type" content="website" />
 
-  <title>Taliqa Muhib | HealthTech Data Scientist &amp; Healthcare AI Researcher</title>
+  <title>Taliqa Muhib | Business &amp; AI Analyst</title>
+
+  <script>
+    (() => {
+      try {
+        const savedTheme = localStorage.getItem("portfolio-theme");
+        const systemPrefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+        document.documentElement.dataset.theme =
+          savedTheme === "light" || savedTheme === "dark"
+            ? savedTheme
+            : systemPrefersDark ? "dark" : "light";
+      } catch {
+        document.documentElement.dataset.theme = "light";
+      }
+    })();
+  </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
     href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@500;600;700;800&display=swap"
     rel="stylesheet" />
-  <link rel="stylesheet" href="css/portfolio.css?v=1.1" />
-  <link rel="stylesheet" href="css/chatbot.css?v=1.1" />
+  <link rel="stylesheet" href="css/portfolio.css?v=1.4" />
 </head>
 
 <body>
@@ -45,19 +59,22 @@
 
       <nav class="nav-links" id="nav-links" aria-label="Primary">
         <a href="#home">Home</a>
-        <a href="#focus">Focus</a>
+        <a href="#focus">What I Do</a>
         <a href="#projects">Projects</a>
         <a href="#skills">Skills</a>
-        <a href="#research">Research</a>
-        <a href="#journey">Journey</a>
-        <a href="#recruiters">For Recruiters</a>
         <a href="#contact" class="nav-cta">Contact</a>
       </nav>
 
-      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu"
-        aria-expanded="false" aria-controls="nav-links">
-        <span></span><span></span><span></span>
-      </button>
+      <div class="nav-tools">
+        <div class="theme-switch" id="theme-switch" role="group" aria-label="Color theme">
+          <button type="button" data-theme-option="light" aria-pressed="true">Light</button>
+          <button type="button" data-theme-option="dark" aria-pressed="false">Dark</button>
+        </div>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu"
+          aria-expanded="false" aria-controls="nav-links">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -66,79 +83,28 @@
     <section class="hero" id="home">
       <div class="container hero-simple">
         <div class="hero-content">
-          <p class="hero-kicker">TALIQA MUHIB</p>
-          <h1 class="hero-title">AI RESEARCHER</h1>
-          <p class="hero-subtitle">NeuroAI · Medical AI · Computational Neuroscience</p>
-          <p class="hero-line">Computing the brain. Understanding intelligence.</p>
+          <p class="hero-kicker">BUSINESS &amp; AI ANALYST</p>
+          <h1 class="hero-title">Taliqa Muhib</h1>
+          <p class="hero-subtitle">Find the bottleneck. Put AI to work responsibly.</p>
+          <p class="hero-line">
+            I analyze business workflows to uncover bottlenecks and guide responsible AI adoption. My projects span healthcare analytics, machine learning, medical imaging, EEG research, and climate data.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#focus">What I do</a>
+            <a class="btn btn-outline" href="#projects">View projects</a>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- ============ WHAT I DO BREAKDOWN ============ -->
-    <section class="section section-breakdown" id="what-i-do">
-      <div class="container">
-        <header class="section-head reveal">
-          <p class="section-eyebrow">Research & Expertise</p>
-          <h2 class="section-title">What I Do</h2>
-          <p class="section-lead">Exploring the intersection of neuroscience, AI, and clinical research.</p>
-        </header>
-
-        <div class="breakdown-grid">
-          <article class="breakdown-card reveal">
-            <div class="card-number">01</div>
-            <h3>Neuroscience Research</h3>
-            <p>EEG signal analysis, connectivity mapping, and brain dynamics using graph signal processing.</p>
-            <ul class="card-tags">
-              <li>EEG</li>
-              <li>Connectivity</li>
-              <li>Signal Processing</li>
-            </ul>
-          </article>
-
-          <article class="breakdown-card reveal">
-            <div class="card-number">02</div>
-            <h3>Deep Learning & AI</h3>
-            <p>Vision Transformers, neural networks, and brain-inspired AI systems for medical imaging and diagnosis support.</p>
-            <ul class="card-tags">
-              <li>Deep Learning</li>
-              <li>Medical AI</li>
-              <li>NeuroAI</li>
-            </ul>
-          </article>
-
-          <article class="breakdown-card reveal">
-            <div class="card-number">03</div>
-            <h3>Healthcare Analytics</h3>
-            <p>Patient pathway analysis, predictive modelling, and data-driven dashboards for clinical decision support.</p>
-            <ul class="card-tags">
-              <li>Dashboards</li>
-              <li>Prediction</li>
-              <li>Analytics</li>
-            </ul>
-          </article>
-
-          <article class="breakdown-card reveal">
-            <div class="card-number">04</div>
-            <h3>Responsible AI</h3>
-            <p>Evaluating safety, bias, and reliability of AI systems in healthcare to ensure trustworthy research outcomes.</p>
-            <ul class="card-tags">
-              <li>Ethics</li>
-              <li>Evaluation</li>
-              <li>Trust</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ HEALTHTECH FOCUS ============ -->
+    <!-- ============ HOW I HELP ============ -->
     <section class="section" id="focus">
       <div class="container">
         <header class="section-head reveal">
-          <p class="section-eyebrow">What I do</p>
-          <h2 class="section-title">HealthTech Focus</h2>
+          <p class="section-eyebrow">A practical approach</p>
+          <h2 class="section-title">What I Do</h2>
           <p class="section-lead">
-            Four areas where I turn healthcare and operational data into decisions.
+            Start with the problem, find the right use for AI, and measure whether it helps.
           </p>
         </header>
 
@@ -149,8 +115,8 @@
                 <path d="M3 12h4l2 5 4-14 2 9h6" stroke-linecap="round" stroke-linejoin="round" />
               </svg>
             </div>
-            <h3>Patient Pathway Analytics</h3>
-            <p>Referral trends, waiting times, appointment progression, engagement, and retention.</p>
+            <h3>Find the bottleneck</h3>
+            <p>Map workflows to find delays, repeated work, handoffs, and decision gaps.</p>
           </article>
 
           <article class="focus-card reveal">
@@ -159,8 +125,8 @@
                 <path d="M4 19V5m0 14h16M8 15l3-4 3 3 4-6" stroke-linecap="round" stroke-linejoin="round" />
               </svg>
             </div>
-            <h3>Predictive Modelling</h3>
-            <p>Appointment no-show prediction, demand forecasting, patient risk segmentation, and service planning.</p>
+            <h3>Assess AI fit</h3>
+            <p>Match business needs to useful AI opportunities, available data, and practical constraints.</p>
           </article>
 
           <article class="focus-card reveal">
@@ -170,8 +136,8 @@
                 <path d="M7 14v-3m5 3V9m5 5v-5" stroke-linecap="round" />
               </svg>
             </div>
-            <h3>Healthcare Dashboards</h3>
-            <p>Tableau and Power BI dashboards for operational monitoring, clinical insight, and leadership reporting.</p>
+            <h3>Plan adoption</h3>
+            <p>Shape a responsible rollout with clear ownership, human review, and manageable risk.</p>
           </article>
 
           <article class="focus-card reveal">
@@ -182,8 +148,8 @@
                   stroke-linecap="round" />
               </svg>
             </div>
-            <h3>Clinical AI Research</h3>
-            <p>EEG analysis, graph signal processing, medical imaging, and responsible healthcare AI.</p>
+            <h3>Measure outcomes</h3>
+            <p>Set success measures before launch and use results to improve the workflow over time.</p>
           </article>
         </div>
       </div>
@@ -194,9 +160,9 @@
       <div class="container">
         <header class="section-head reveal">
           <p class="section-eyebrow">Selected work</p>
-          <h2 class="section-title">Featured Projects</h2>
+          <h2 class="section-title">Selected Projects</h2>
           <p class="section-lead">
-            Healthcare analytics, predictive modelling, dashboards, and applied research.
+            Applied analytics, machine learning, and healthcare research.
           </p>
         </header>
 
@@ -442,12 +408,13 @@
       <div class="container">
         <header class="section-head reveal">
           <p class="section-eyebrow">Toolkit</p>
-          <h2 class="section-title">Skills</h2>
-          <p class="section-lead">Grouped by how I use them across healthcare data work.</p>
+          <h2 class="section-title">Skills &amp; Expertise</h2>
+          <p class="section-lead">Business analysis, responsible AI, data science, and healthcare analytics.</p>
         </header>
 
         <div class="skills-tabs reveal" role="tablist" aria-label="Skill groups">
           <button class="skill-tab is-active" data-skill="ds" role="tab" aria-selected="true">Data Science &amp; ML</button>
+          <button class="skill-tab" data-skill="adoption" role="tab" aria-selected="false">AI Adoption</button>
           <button class="skill-tab" data-skill="ha" role="tab" aria-selected="false">Healthcare Analytics</button>
           <button class="skill-tab" data-skill="bi" role="tab" aria-selected="false">Data &amp; BI</button>
           <button class="skill-tab" data-skill="research" role="tab" aria-selected="false">Research &amp; AI</button>
@@ -459,6 +426,13 @@
               <li>Python</li><li>Pandas</li><li>NumPy</li><li>Scikit-learn</li>
               <li>Statistical Analysis</li><li>Predictive Modelling</li><li>Classification</li>
               <li>Regression</li><li>Feature Engineering</li><li>Model Evaluation</li>
+            </ul>
+          </div>
+          <div class="skill-panel" data-panel="adoption" role="tabpanel" hidden>
+            <ul class="chip-list">
+              <li>Business Process Analysis</li><li>Bottleneck Analysis</li>
+              <li>AI Opportunity Assessment</li><li>Workflow Mapping</li>
+              <li>Responsible AI</li><li>Success Metrics</li>
             </ul>
           </div>
           <div class="skill-panel" data-panel="ha" role="tabpanel" hidden>
@@ -489,6 +463,10 @@
     <section class="section section-alt" id="research">
       <div class="container">
         <div class="research-highlight reveal">
+          <figure class="research-visual">
+            <img src="assets/brain-hero.png" alt="Illustration of brain networks and signal activity" />
+          </figure>
+          <div class="research-copy">
           <span class="badge badge-research">Research Highlight</span>
           <h2>EEG + Graph Signal Processing for Neurodegenerative Disease Research</h2>
           <p>
@@ -504,6 +482,7 @@
             </svg>
             This work is research-only and is not intended for clinical diagnosis.
           </p>
+          </div>
         </div>
       </div>
     </section>
@@ -513,7 +492,7 @@
       <div class="container">
         <header class="section-head reveal">
           <p class="section-eyebrow">Background</p>
-          <h2 class="section-title">Education &amp; Research Journey</h2>
+          <h2 class="section-title">Education &amp; Research</h2>
         </header>
 
         <ol class="timeline">
@@ -548,58 +527,13 @@
       </div>
     </section>
 
-    <!-- ============ RECRUITERS ============ -->
-    <section class="section section-alt" id="recruiters">
-      <div class="container">
-        <header class="section-head reveal">
-          <p class="section-eyebrow">For hiring teams</p>
-          <h2 class="section-title">Why I fit HealthTech Data Science roles</h2>
-        </header>
-
-        <div class="recruiter-grid">
-          <article class="recruiter-card reveal">
-            <span class="recruiter-num">01</span>
-            <h3>Healthcare AI research background</h3>
-            <p>MRes research in EEG, graph signal processing, and machine learning for
-              neurodegenerative disease detection.</p>
-          </article>
-          <article class="recruiter-card reveal">
-            <span class="recruiter-num">02</span>
-            <h3>Python, SQL, ML, and dashboarding skills</h3>
-            <p>End-to-end workflows from data pipelines to models and Tableau/Power BI
-              reporting.</p>
-          </article>
-          <article class="recruiter-card reveal">
-            <span class="recruiter-num">03</span>
-            <h3>Translating data into stakeholder insight</h3>
-            <p>Experience turning complex clinical and operational data into clear insights
-              for planning and decisions.</p>
-          </article>
-          <article class="recruiter-card reveal">
-            <span class="recruiter-num">04</span>
-            <h3>Focused on outcomes and responsible AI</h3>
-            <p>Strong interest in patient outcomes, service improvement, and responsible,
-              research-first AI.</p>
-          </article>
-        </div>
-
-        <p class="availability reveal">
-          <span class="status-dot" aria-hidden="true"></span>
-          Pakistan-based, open to remote roles and relocation opportunities depending on
-          role and visa requirements.
-        </p>
-      </div>
-    </section>
-
     <!-- ============ CONTACT ============ -->
     <section class="section" id="contact">
       <div class="container">
         <div class="contact-card reveal">
-          <h2>Let&rsquo;s work together</h2>
+          <h2>Let&rsquo;s find where AI fits</h2>
           <p>
-            Open to HealthTech Data Scientist, Healthcare Data Scientist, Clinical AI
-            Researcher, Patient Pathway Analyst, and Senior Data Analyst roles in digital
-            health. Happy to share my CV, walk through projects, or discuss a fit.
+            Looking at a workflow bottleneck or exploring where AI could help? Get in touch to talk through the problem and practical next steps.
           </p>
           <div class="contact-actions">
             <a class="btn btn-primary" href="mailto:taliqa.muhib@gmail.com">Email Me</a>
@@ -619,7 +553,7 @@
     <div class="container footer-inner">
       <p class="footer-brand">Taliqa Muhib</p>
       <p class="footer-tag">
-        &copy; 2026 Taliqa Muhib. HealthTech Data Science | Healthcare AI | Patient Pathway Analytics
+        &copy; 2026 Taliqa Muhib. Business analysis | Practical AI adoption | Healthcare analytics
       </p>
       <div class="footer-links">
         <a href="mailto:taliqa.muhib@gmail.com">Email</a>
@@ -636,8 +570,7 @@
     </svg>
   </button>
 
-  <script src="js/portfolio.js?v=1.1"></script>
-  <script src="js/rag-chatbot.js?v=1.1"></script>
+  <script src="js/portfolio.js?v=1.4"></script>
 </body>
 
 </html>

@@ -2,7 +2,9 @@
 
 **Business & AI Analyst | Healthcare Data Scientist**
 
-I analyze business processes to find bottlenecks and help businesses and entrepreneurs identify practical, responsible ways to integrate AI into their business models and workflows.
+*Find the bottleneck. Put AI to work responsibly.*
+
+I analyze business workflows to uncover bottlenecks and guide responsible AI adoption. My projects span healthcare analytics, machine learning, medical imaging, EEG research, and climate data.
 
 ## What I Do
 

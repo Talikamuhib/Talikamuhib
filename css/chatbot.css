@@ -5,7 +5,7 @@
 
 .rag-widget {
   position: fixed;
-  left: 24px;
+  right: 24px;
   bottom: 24px;
   z-index: 1200;
   font-family: "Inter", system-ui, -apple-system, sans-serif;
@@ -44,7 +44,7 @@
 /* ---------- Panel ---------- */
 .rag-panel {
   position: fixed;
-  left: 24px;
+  right: 24px;
   bottom: 24px;
   width: min(384px, calc(100vw - 32px));
   height: min(560px, calc(100vh - 48px));
@@ -279,7 +279,7 @@
 
 /* ---------- Responsive ---------- */
 @media (max-width: 520px) {
-  .rag-widget { left: 16px; bottom: 16px; }
+  .rag-widget { right: 16px; bottom: 16px; }
   .rag-launcher-label { display: none; }
   .rag-launcher { padding: 14px; }
   .rag-panel {
@@ -296,4 +296,152 @@
   .rag-panel { animation: none; }
   .rag-dot, .rag-typing span { animation: none; }
   .rag-launcher, .rag-input button, .rag-chip { transition: none; }
+}
+
+html[data-theme="light"] .rag-panel {
+  background: var(--surface);
+  border-color: var(--border);
+  box-shadow: 0 18px 48px rgba(20, 35, 28, 0.18);
+}
+
+html[data-theme="light"] .rag-header {
+  background: var(--surface-2);
+  border-bottom-color: var(--border);
+}
+
+html[data-theme="light"] .rag-title,
+html[data-theme="light"] .rag-close:hover {
+  color: var(--text);
+}
+
+html[data-theme="light"] .rag-sub,
+html[data-theme="light"] .rag-close,
+html[data-theme="light"] .rag-disclaimer {
+  color: var(--text-muted);
+}
+
+html[data-theme="light"] .rag-msg-bot .rag-bubble {
+  color: var(--text);
+  background: var(--surface-2);
+  border-color: var(--border);
+}
+
+html[data-theme="light"] .rag-msg-user .rag-bubble,
+html[data-theme="light"] .rag-launcher,
+html[data-theme="light"] .rag-input button {
+  color: #ffffff;
+  background: var(--accent);
+}
+
+html[data-theme="light"] .rag-sources {
+  border-top-color: var(--border);
+}
+
+html[data-theme="light"] .rag-sources-label {
+  color: var(--text-dim);
+}
+
+html[data-theme="light"] .rag-source {
+  color: var(--accent);
+  background: var(--accent-soft);
+  border-color: var(--border-strong);
+}
+
+html[data-theme="light"] .rag-chip {
+  color: var(--text-muted);
+  border-color: var(--border);
+}
+
+html[data-theme="light"] .rag-chip:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+html[data-theme="light"] .rag-input {
+  border-top-color: var(--border);
+}
+
+html[data-theme="light"] .rag-input input {
+  color: var(--text);
+  background: var(--bg);
+  border-color: var(--border-strong);
+}
+
+html[data-theme="light"] .rag-input input::placeholder {
+  color: var(--text-dim);
+}
+
+html[data-theme="light"] .rag-panel {
+  background: var(--surface);
+  border-color: var(--border);
+  box-shadow: 0 18px 48px rgba(20, 35, 28, 0.18);
+}
+
+html[data-theme="light"] .rag-header {
+  background: var(--surface-2);
+  border-bottom-color: var(--border);
+}
+
+html[data-theme="light"] .rag-title,
+html[data-theme="light"] .rag-close:hover {
+  color: var(--text);
+}
+
+html[data-theme="light"] .rag-sub,
+html[data-theme="light"] .rag-close,
+html[data-theme="light"] .rag-disclaimer {
+  color: var(--text-muted);
+}
+
+html[data-theme="light"] .rag-msg-bot .rag-bubble {
+  color: var(--text);
+  background: var(--surface-2);
+  border-color: var(--border);
+}
+
+html[data-theme="light"] .rag-msg-user .rag-bubble,
+html[data-theme="light"] .rag-launcher,
+html[data-theme="light"] .rag-input button {
+  color: #ffffff;
+  background: var(--accent);
+}
+
+html[data-theme="light"] .rag-sources {
+  border-top-color: var(--border);
+}
+
+html[data-theme="light"] .rag-sources-label {
+  color: var(--text-dim);
+}
+
+html[data-theme="light"] .rag-source {
+  color: var(--accent);
+  background: var(--accent-soft);
+  border-color: var(--border-strong);
+}
+
+html[data-theme="light"] .rag-chip {
+  color: var(--text-muted);
+  border-color: var(--border);
+}
+
+html[data-theme="light"] .rag-chip:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+html[data-theme="light"] .rag-input {
+  border-top-color: var(--border);
+}
+
+html[data-theme="light"] .rag-input input {
+  color: var(--text);
+  background: var(--bg);
+  border-color: var(--border-strong);
+}
+
+html[data-theme="light"] .rag-input input::placeholder {
+  color: var(--text-dim);
 }

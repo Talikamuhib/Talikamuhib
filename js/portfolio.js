@@ -7,6 +7,30 @@
   const $ = (sel, ctx = document) => ctx.querySelector(sel);
   const $$ = (sel, ctx = document) => Array.from(ctx.querySelectorAll(sel));
 
+  /* ---------- Color theme ---------- */
+  const themeOptions = $$("#theme-switch [data-theme-option]");
+  const applyTheme = (theme) => {
+    document.documentElement.dataset.theme = theme;
+    themeOptions.forEach((option) => {
+      option.setAttribute("aria-pressed", String(option.dataset.themeOption === theme));
+    });
+    const themeColor = $('meta[name="theme-color"]');
+    if (themeColor) themeColor.setAttribute("content", theme === "dark" ? "#141918" : "#ffffff");
+  };
+
+  themeOptions.forEach((option) => {
+    option.addEventListener("click", () => {
+      const theme = option.dataset.themeOption;
+      applyTheme(theme);
+      try {
+        localStorage.setItem("portfolio-theme", theme);
+      } catch {
+        // Theme selection still works when storage is unavailable.
+      }
+    });
+  });
+  applyTheme(document.documentElement.dataset.theme || "light");
+
   /* ---------- Navbar: scrolled state ---------- */
   const navbar = $("#navbar");
   const onScroll = () => {
