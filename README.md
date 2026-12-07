@@ -1,68 +1,30 @@
-```diff
-+ $ whoami
-+ > Taliqa Muhib (Tee)
-+ > healthtech data scientist | healthcare AI researcher
+# Hi, I'm Taliqa Muhib
 
-+ $ role
-+ > data scientist
-+ > healthcare AI researcher
-+ > patient pathway analytics enthusiast
+**Business & AI Analyst | Healthcare Data Scientist**
 
-+ $ about
-+ > building data science projects for digital health, clinical analytics & patient outcomes
-+ > interested in ADHD care, neurodiversity, EEG, predictive modelling & healthcare operations
-+ > turning messy health data into clear insights, dashboards & ML models
+I analyze business processes to find bottlenecks and help businesses and entrepreneurs identify practical, responsible ways to integrate AI into their business models and workflows.
 
-+ $ current_focus
-+ > healthcare analytics
-+ > patient journey analysis
-+ > appointment attendance prediction
-+ > EEG-based neurodegenerative disease detection
-+ > responsible AI for clinical and sensitive data
+## What I Do
 
-+ $ featured_projects
-+ > adhd patient pathway analytics dashboard
-+ > healthcare appointment no-show prediction
-+ > eeg neurodegenerative disease detection using graph signal processing
-+ > kidney stone detection using vision transformers
+- Analyze processes and identify operational bottlenecks
+- Find practical AI opportunities tied to business goals
+- Help plan responsible AI adoption across business models and workflows
+- Turn data into clear insights for better decisions
 
-+ $ project_1
-+ > ADHD Patient Pathway Analytics Dashboard
-+ > referral volumes | waiting times | appointment attendance | patient engagement
-+ > python | sql | tableau | pandas | scikit-learn
+## Selected Work
 
-+ $ project_2
-+ > Healthcare Appointment No-Show Prediction
-+ > predictive modelling for scheduling optimisation and service improvement
-+ > logistic regression | random forest | feature engineering | model evaluation
+- Healthcare pathway and patient journey analytics
+- Appointment attendance prediction
+- EEG-based research into neurodegenerative disease
+- Kidney stone detection using vision transformers
 
-+ $ project_3
-+ > EEG Neurodegenerative Disease Detection
-+ > EEG connectivity | graph signal processing | machine learning | healthcare AI
-+ > research-only clinical decision support pipeline
+## Background
 
-+ $ stack
-+ > python | sql | pandas | numpy | scikit-learn | tableau | power bi
-+ > machine learning | statistics | data visualisation | healthcare analytics
-+ > git | github | excel | azure basics
+- MRes Computer Science, Coventry University
+- BSc Computer Science, Fatima Jinnah Women University
 
-+ $ background
-+ > MRes Computer Science - Coventry University
-+ > research: early detection of neurodegenerative disease using EEG & graph signal processing
-+ > BS Computer Science - Fatima Jinnah Women University
-+ > FYP: kidney stone detection in CT images using vision transformers
+## Connect
 
-+ $ looking_for
-+ > healthtech data scientist roles
-+ > healthcare analytics roles
-+ > clinical AI / medical AI research roles
-+ > senior data analyst roles in digital health
-
-+ $ links
-+ > email: taliqa.muhib@gmail.com
-+ > linkedin: linkedin.com/in/talika-muhib
-+ > portfolio: talikamuhib.github.io/Talikamuhib
-
-+ $ status
-+ > building healthtech data science projects 🧠📊
-```
+- [Email](mailto:taliqa.muhib@gmail.com)
+- [LinkedIn](https://linkedin.com/in/talika-muhib)
+- [Portfolio](https://talikamuhib.github.io/Talikamuhib)
